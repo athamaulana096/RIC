@@ -17,7 +17,7 @@
     </header>
 
     <div class="w-full sm:h-[400px] md:h-[500px] lg:h-[500px] overflow-hidden">
-      <img class="w-full h-full object-cover object-center filter grayscale" src="/src/asset/images/food_plate.jpg" alt="Plate" />
+      <img class="w-full h-full object-cover object-center transition duration-500 filter grayscale modal-img" src="/src/asset/images/food_plate.jpg" alt="Plate" />
     </div>
 
     <section>
@@ -54,22 +54,22 @@
       <div class="mx-auto">
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 p-4 sm:p-6 md:p-8">
           <div class="aspect-square overflow-hidden">
-            <img class="w-full h-full object-cover filter grayscale modal-img" src="/src/asset/images/glass.jpg" alt="glass" />
+            <img class="w-full h-full object-cover transition duration-500 filter grayscale modal-img" src="/src/asset/images/glass.jpg" alt="glass" />
           </div>
           <div class="aspect-square overflow-hidden">
-            <img class="w-full h-full object-cover filter grayscale modal-img" src="/src/asset/images/bartender.jpg" alt="bartender" />
+            <img class="w-full h-full object-cover transition duration-500 filter grayscale modal-img" src="/src/asset/images/bartender.jpg" alt="bartender" />
           </div>
           <div class="aspect-square overflow-hidden">
-            <img class="w-full h-full object-cover filter grayscale modal-img" src="/src/asset/images/cocktail.jpg" alt="cocktail" />
+            <img class="w-full h-full object-cover transition duration-500 filter grayscale modal-img" src="/src/asset/images/cocktail.jpg" alt="cocktail" />
           </div>
           <div class="aspect-square overflow-hidden">
-            <img class="w-full h-full object-cover filter grayscale modal-img" src="/src/asset/images/drinks.jpg" alt="drinks" />
+            <img class="w-full h-full object-cover transition duration-500 filter grayscale modal-img" src="/src/asset/images/drinks.jpg" alt="drinks" />
           </div>
           <div class="aspect-square overflow-hidden">
-            <img class="w-full h-full object-cover filter grayscale modal-img" src="/src/asset/images/bar.jpg" alt="bar" />
+            <img class="w-full h-full object-cover transition duration-500 filter grayscale modal-img" src="/src/asset/images/bar.jpg" alt="bar" />
           </div>
           <div class="aspect-square overflow-hidden">
-            <img class="w-full h-full object-cover filter grayscale modal-img" src="/src/asset/images/Food.jpg" alt="food" />
+            <img class="w-full h-full object-cover transition duration-500 filter grayscale modal-img" src="/src/asset/images/Food.jpg" alt="food" />
           </div>
         </div>
       </div>
@@ -83,10 +83,13 @@
     <div id="myModal" class="hidden fixed inset-0 backdrop-blur-md flex items-center justify-center z-50">
       <span class="close absolute top-4 right-6 text-3xl cursor-pointer">❌</span>
       <div class="max-w-3xl w-full px-4">
-        <img class="modal-content w-full h-auto rounded shadow-lg" id="img" />
+        <img class="modal-content w-full h-auto shadow-lg" id="img" />
         <div id="caption" class="text-center text-white mt-2 text-sm sm:text-base"></div>
       </div>
     </div>
+
+    <!-- Color Toggle -->
+    <button id="toggleColorBtn" class="fixed top-4 right-4 bg-black text-white px-4 py-2 text-sm font-bold hover:cursor-pointer hover:bg-gray-800 transition-colors z-50">🎨 Toggle</button>
 
     <script src="/src/script.js"></script>
   </body>
